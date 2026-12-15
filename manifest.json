@@ -1,348 +1,422 @@
 {
   "minecraft": "26.3",
   "loader": "fabric",
-  "revision": 1,
-  "updated": "2026-11-13T20:35:48Z",
+  "revision": 2,
+  "updated": "2026-12-15T12:19:42Z",
   "mods": [
     {
       "name": "architectury-fabric-22.0.5.jar",
       "size": 622542,
-      "sha256": "c6a60979f75fdf07a97971711b42529bc84cd7e4c873625d2ce0faf34278ecda"
+      "sha256": "c6a60979f75fdf07a97971711b42529bc84cd7e4c873625d2ce0faf34278ecda",
+      "git": "6662fe37301dce2a77ffbc78e4c1bc05a0cd66d2"
     },
     {
       "name": "authcore-26.1-26.3-fabric-1.0.2.jar",
       "size": 28115935,
-      "sha256": "4d3101df2ba9fe0ee6e116d9b5b3f09db45e7de88f7789c04bec376e4d746890"
+      "sha256": "4d3101df2ba9fe0ee6e116d9b5b3f09db45e7de88f7789c04bec376e4d746890",
+      "git": "5a59188c494116501a55cfb42f82b576ff947027"
     },
     {
       "name": "balm-fabric-26.3-26.3.0.3.jar",
       "size": 1213047,
-      "sha256": "58dfb365cf00580abac9be69fbdac0271c7a8ce9d57d2f785933f49b37b18efd"
+      "sha256": "58dfb365cf00580abac9be69fbdac0271c7a8ce9d57d2f785933f49b37b18efd",
+      "git": "863d82e32844e0422fc0ea0a358aea1c1d645348"
     },
     {
       "name": "betterarcheology-fabric-26.3-1.3.9.jar",
       "size": 3113287,
-      "sha256": "fa6ad484d0a578eb2ee19693a4c5f5a40e831fcbe7f08c7596b407876c2f559a"
+      "sha256": "fa6ad484d0a578eb2ee19693a4c5f5a40e831fcbe7f08c7596b407876c2f559a",
+      "git": "7d288316c5b724912c648c11d34c6fa51a0b2a19"
     },
     {
       "name": "BetterF3-20.0.0-Fabric-26.3.jar",
       "size": 719577,
-      "sha256": "e3ae4820dbbed0cd33e2b89dbb16b8a9f40fa576b39bc83f797658f4468738a5"
+      "sha256": "e3ae4820dbbed0cd33e2b89dbb16b8a9f40fa576b39bc83f797658f4468738a5",
+      "git": "d14ab6c8e28c4d3fa4058e14eab7a01796dc85e7"
     },
     {
       "name": "biome-title-0.1.0+mc26.3.jar",
       "size": 33051,
-      "sha256": "a8baf870f6075c4635f61a18dfa288d027ee76fb1a1abfeb3ac2d23794419329"
+      "sha256": "a8baf870f6075c4635f61a18dfa288d027ee76fb1a1abfeb3ac2d23794419329",
+      "git": "b62604b21a758d8d4e939229c4749c893b76fb2b"
     },
     {
       "name": "carryon-fabric-26.3-2.12.2.jar",
       "size": 380139,
-      "sha256": "a7cb979ba66e7e4542a93676899336d239782cb7ed0ea81e88b94548e6ce9d5d"
+      "sha256": "a7cb979ba66e7e4542a93676899336d239782cb7ed0ea81e88b94548e6ce9d5d",
+      "git": "2011e29259b7c41cf1b0881ce539aee4304b245a"
     },
     {
       "name": "chat_heads-1.3.2-fabric-26.3.jar",
       "size": 98686,
-      "sha256": "1da6f5e86ba3920e096509e1d6d7bb5613b7458ff5b2d4be7144925e0d3f545d"
+      "sha256": "1da6f5e86ba3920e096509e1d6d7bb5613b7458ff5b2d4be7144925e0d3f545d",
+      "git": "4a38ef9c9b9f8ffaa0482a936ed40e7be066370a"
     },
     {
       "name": "chatpatches-8.0.0+26.3-fabric.jar",
       "size": 1542732,
-      "sha256": "021309a6814c575915a2d691257a34dde098cd83d3e178bf3ce84bd02dc073b1"
+      "sha256": "021309a6814c575915a2d691257a34dde098cd83d3e178bf3ce84bd02dc073b1",
+      "git": "989500e914f2f2602659ae2d888df3fc0e289c02"
     },
     {
       "name": "chestsearchbar-fabric-26.3-1.7.0.jar",
       "size": 48995,
-      "sha256": "bb52a5e306083dca16737dacce587a9d142aa7e2484b5b0711a9f8daf0b494a5"
+      "sha256": "bb52a5e306083dca16737dacce587a9d142aa7e2484b5b0711a9f8daf0b494a5",
+      "git": "32912d64b6ffb4f79a32054cfafa461d1581ca6b"
     },
     {
       "name": "climaterivers-v26.3.1-mc26.3.x+fabric.jar",
       "size": 44047,
-      "sha256": "d991acdaeb1ca17569b11a3cf908607cb18f846472e82ad0d667233b780b0f44"
+      "sha256": "d991acdaeb1ca17569b11a3cf908607cb18f846472e82ad0d667233b780b0f44",
+      "git": "8e057b64b9ca30cc55ee3554c3524ba334ab33fa"
     },
     {
       "name": "cloth-config-fabric-26.3.159.jar",
       "size": 1135009,
-      "sha256": "1716b9964f90d2b885f9bd3887f8824b71b55c32a4123a5853486e722f7c2e4b"
+      "sha256": "1716b9964f90d2b885f9bd3887f8824b71b55c32a4123a5853486e722f7c2e4b",
+      "git": "18a454e6d4c5cf02f926ede5c71f71b5d94737a6"
     },
     {
       "name": "Clumps-fabric-26.3-26.3.2.jar",
       "size": 20154,
-      "sha256": "8c72b1505a11ad93ed19b5a914eb6a036da92eb323d58da288bef36c19ed7624"
+      "sha256": "8c72b1505a11ad93ed19b5a914eb6a036da92eb323d58da288bef36c19ed7624",
+      "git": "a3fdfaf4fd54ca68d0de9694b85fac33fca2fea1"
     },
     {
       "name": "copperrails-1.1.1+mc26.3.jar",
       "size": 150373,
-      "sha256": "8a6c60b914139e90c578d711c6c95b6e197310a617f60ba3d34acd51ba036d8b"
+      "sha256": "8a6c60b914139e90c578d711c6c95b6e197310a617f60ba3d34acd51ba036d8b",
+      "git": "d2f9249191243314cabbaab0f0641e0927915bcd"
     },
     {
       "name": "easy_npc-fabric-26.3-7.18.0.jar",
       "size": 3245521,
-      "sha256": "091b9d79fba9ea00d85083bff5b3470feefdd736db7ce5fafb42e95833915ed6"
+      "sha256": "091b9d79fba9ea00d85083bff5b3470feefdd736db7ce5fafb42e95833915ed6",
+      "git": "f1e8916c972554cb76816f0ac62066a4df198874"
     },
     {
       "name": "easy_npc_bundle-fabric-26.3-7.18.0.jar",
       "size": 25253,
-      "sha256": "f59614d5daa5d0054d359d19c29740c2bdb82b529cce3dceb15c373fb3aa8b9b"
+      "sha256": "f59614d5daa5d0054d359d19c29740c2bdb82b529cce3dceb15c373fb3aa8b9b",
+      "git": "62370140b9efa00c40f9de045c035e3b7e67e287"
     },
     {
       "name": "easy_npc_config_ui-fabric-26.3-7.18.0.jar",
       "size": 1184186,
-      "sha256": "50476cb488bc2dcd1e539915d5648f54717da55b335b4f85303c5fc1e980bfad"
+      "sha256": "50476cb488bc2dcd1e539915d5648f54717da55b335b4f85303c5fc1e980bfad",
+      "git": "8f68b41091ad2ae554431d5cef273e9851b08c55"
     },
     {
       "name": "Ecologics-NeoFab-26.3-2.7.3.jar",
       "size": 3198225,
-      "sha256": "7c96e84b2a320e3389d1a5a3dcc3b6fe81ff5b1264407626e5e959a72293c0bf"
+      "sha256": "7c96e84b2a320e3389d1a5a3dcc3b6fe81ff5b1264407626e5e959a72293c0bf",
+      "git": "9b52d4bc4375ac88aec0ff9609a7fe5bef86a882"
     },
     {
       "name": "entityculling-fabric-1.12.0-mc26.3.jar",
       "size": 1520440,
-      "sha256": "c6275e2b5bf3736d471b9714403b702bdb95cfd8dbf8edbdc2214ca6ba14823f"
+      "sha256": "c6275e2b5bf3736d471b9714403b702bdb95cfd8dbf8edbdc2214ca6ba14823f",
+      "git": "14cb247967c69dc024b1717e533e5063487eb0da"
+    },
+    {
+      "name": "eras-0.2.0.jar",
+      "size": 47287,
+      "sha256": "66f4585707d50533b4deb353757c474bd9fabbe768e53e00e17466e8b4952f0f",
+      "git": "0d237be9f9ef7cc87b302f95fe6b5bc2e0a19e3a"
     },
     {
       "name": "fabric-api-0.166.2+26.3.jar",
       "size": 1797523,
-      "sha256": "e8acacc7836f39237c83c2a664b039647ee36f93822797acc40cda44666002ea"
+      "sha256": "e8acacc7836f39237c83c2a664b039647ee36f93822797acc40cda44666002ea",
+      "git": "09a16060918ae757805418d993a036229874d95b"
     },
     {
       "name": "fabric-language-kotlin-1.14.2+kotlin.2.4.21.jar",
       "size": 8142878,
-      "sha256": "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9"
+      "sha256": "fbdbf5286ab9d65fedb49e6e01c15e338ae303eb7b9d8c7423d0a9bcfe526ef9",
+      "git": "e563cf08553f236aa5667bff905d9b18011136af"
     },
     {
       "name": "FallingTree-26.3-25.jar",
       "size": 493853,
-      "sha256": "1ad561a6e8b314f8db113f6c15064d822dd13291b72c7e9363bbafe8e5d6a0d1"
+      "sha256": "1ad561a6e8b314f8db113f6c15064d822dd13291b72c7e9363bbafe8e5d6a0d1",
+      "git": "52122a74f84c0caec2a24aff23d1b9cc071c8bb6"
     },
     {
       "name": "FarmersDelight-26.3-3.6.30+refabricated.jar",
       "size": 3482244,
-      "sha256": "930dcbc51aa2435d4345955aee7b2bbb5bc43c94c8d0859da703c645e9587269"
+      "sha256": "930dcbc51aa2435d4345955aee7b2bbb5bc43c94c8d0859da703c645e9587269",
+      "git": "39989f49969ad8fb7a3afafcc3693fece6f16db6"
     },
     {
       "name": "ferritecore-9.0.0-fabric.jar",
       "size": 72677,
-      "sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22"
+      "sha256": "213966c72ed967acc7392beb28a866fba301ff56b9976c2e7801c2db7de6bf22",
+      "git": "2cf6f58e892995f4cc24d3f72dc7d682db635bee"
     },
     {
       "name": "ForgeConfigAPIPort-v26.3.1-mc26.3.x-Fabric.jar",
       "size": 609574,
-      "sha256": "95cc2bd7a943f910a54baf2f65acde301dcfb3d8aeff2c989c04c416d5a4a1cd"
+      "sha256": "95cc2bd7a943f910a54baf2f65acde301dcfb3d8aeff2c989c04c416d5a4a1cd",
+      "git": "4f4f01ae681ff79116b2e0221555e24e1b24b6c0"
     },
     {
       "name": "formations-1.0.4-fabric-mc26.3.jar",
       "size": 292174,
-      "sha256": "cc4a456a9f1ab85414a4cb654a29544176f9e74dab4b1882d568342e1f9b84b3"
+      "sha256": "cc4a456a9f1ab85414a4cb654a29544176f9e74dab4b1882d568342e1f9b84b3",
+      "git": "6ff75c224c69718474f10c157667ea42a0d59979"
     },
     {
       "name": "formationsnether-1.0.5b-mc1.21+.jar",
       "size": 330916,
-      "sha256": "b903e98fdeacb5b70b10baafe224c512a6efa843c53f0386d50cc48ce4ad19c9"
+      "sha256": "b903e98fdeacb5b70b10baafe224c512a6efa843c53f0386d50cc48ce4ad19c9",
+      "git": "6e698de751acf633cf75845eb1b2e3e8dbb86409"
     },
     {
       "name": "formationsoverworld-1.0.5c-mc1.21+.jar",
       "size": 600780,
-      "sha256": "8ac52001fd43b70bdb72209198152ae44137b476cf9124618f3c7106b95524ba"
+      "sha256": "8ac52001fd43b70bdb72209198152ae44137b476cf9124618f3c7106b95524ba",
+      "git": "8279a21fee7113526f668c8740e4008b9ec3602c"
     },
     {
       "name": "fzzy_config-0.7.7+fix3+26.3.jar",
       "size": 2375413,
-      "sha256": "3d98c61215ae5eb2fe08db5cac6b0da08dc1b6f0a9ac082a3a9ead8eed736b2a"
+      "sha256": "3d98c61215ae5eb2fe08db5cac6b0da08dc1b6f0a9ac082a3a9ead8eed736b2a",
+      "git": "a60562df53fd784ab1e21d355233a11f0acb4fc4"
     },
     {
       "name": "geckolib-fabric-26.3-5.5.7.jar",
       "size": 1191230,
-      "sha256": "0e397991dae6e1aee9a342f80b740fe4fef6d161dc8abe694c6a555317163f82"
+      "sha256": "0e397991dae6e1aee9a342f80b740fe4fef6d161dc8abe694c6a555317163f82",
+      "git": "e1f1523e1364d24a4e0d7c383f430893a03494eb"
     },
     {
       "name": "ImmediatelyFast-Fabric-1.17.1+26.3.jar",
       "size": 99586,
-      "sha256": "4b346661cd0811d98a6df8c9faeb8fafd9326ab88248430e8bec845ef1ff6dca"
+      "sha256": "4b346661cd0811d98a6df8c9faeb8fafd9326ab88248430e8bec845ef1ff6dca",
+      "git": "0b7ad5d067e3492dd6e5069523db7803ec41c05e"
     },
     {
       "name": "immersiveui-fabric-26.3-0.3.7+26.3.jar",
       "size": 210019,
-      "sha256": "cb1ef2b4fcc8eefe66855b36b8da7c6bcb643efdf3e5e059c9c9073c3fd9d800"
+      "sha256": "cb1ef2b4fcc8eefe66855b36b8da7c6bcb643efdf3e5e059c9c9073c3fd9d800",
+      "git": "2a159fc1d8c08bc64d202fd5b9a32d658fbc0810"
     },
     {
       "name": "Jade-mc26.3-Fabric-26.3.5.jar",
       "size": 1092685,
-      "sha256": "4899d6c60afa2af859b3a7e0824d0ef6b404f26458f831e3d877faa36be9af1c"
+      "sha256": "4899d6c60afa2af859b3a7e0824d0ef6b404f26458f831e3d877faa36be9af1c",
+      "git": "5dd9dcd1b70899ddf173cbaa142b4d5cb7d318ba"
     },
     {
       "name": "jei-26.3-fabric-31.17.0.113.jar",
       "size": 4829947,
-      "sha256": "b1b26d04fb9cf574cdf66f2f7da58d0d743bb47d15eaa1dfdece5ba8973a23e1"
+      "sha256": "b1b26d04fb9cf574cdf66f2f7da58d0d743bb47d15eaa1dfdece5ba8973a23e1",
+      "git": "1401d6476e1a3d88896351b7d04a6bf81dfc0ff4"
     },
     {
       "name": "lambdynamiclights-4.13.0+26.3.jar",
       "size": 1345715,
-      "sha256": "b7550288423affed86370acd80d064876d7e256f5489461b7ff7941627552ab2"
+      "sha256": "b7550288423affed86370acd80d064876d7e256f5489461b7ff7941627552ab2",
+      "git": "f1ddd7d3900f0b1e13a168ebaffcb5901b6c68b1"
     },
     {
       "name": "lithium-fabric-0.26.3+mc26.3.jar",
       "size": 919892,
-      "sha256": "103b6aab3932f119155565254a3f33b1be0da26b9bf7a5eec24851542144fc78"
+      "sha256": "103b6aab3932f119155565254a3f33b1be0da26b9bf7a5eec24851542144fc78",
+      "git": "7eaff835da8a2aa05aa079bf017b7ce58b015dd7"
     },
     {
       "name": "lithostitched-2.0.6-fabric-26.3.jar",
       "size": 997092,
-      "sha256": "31c5fff53420a2af5aa231a7620af089054456d9a0cfc763e571332e0253872b"
+      "sha256": "31c5fff53420a2af5aa231a7620af089054456d9a0cfc763e571332e0253872b",
+      "git": "8afe18d435a76114096144f5ef728c472e1dccfd"
     },
     {
       "name": "lootr-fabric-26.3-1.25.42.124.jar",
       "size": 1583342,
-      "sha256": "96cead3dd6280aa22104c8f87515cb8c6c8a589c0e581a62b0169996ce115f74"
+      "sha256": "96cead3dd6280aa22104c8f87515cb8c6c8a589c0e581a62b0169996ce115f74",
+      "git": "81614c5c77a74a077a192dd51521515e2707191a"
     },
     {
       "name": "ly-clumps-v1.1.0.jar",
       "size": 80753,
-      "sha256": "b6795cdf7e7b28993972a6bedc38629476f7ad5639a4d566600caccf3607063a"
+      "sha256": "b6795cdf7e7b28993972a6bedc38629476f7ad5639a4d566600caccf3607063a",
+      "git": "aab8581d0102892cc46c002c55f56efd2acf5fcc"
     },
     {
       "name": "magnumtorch-v26.3.0-mc26.3.x+fabric.jar",
       "size": 94010,
-      "sha256": "ac10a933ce4eb265f0b8f0c38d176b60a81a38cc57a0866b087356f5dd3fc878"
+      "sha256": "ac10a933ce4eb265f0b8f0c38d176b60a81a38cc57a0866b087356f5dd3fc878",
+      "git": "aa7c660123589be8d61516d83d43ac6c24798ece"
     },
     {
       "name": "majruszs-difficulty-fabric-26.3-1.9.10.jar",
       "size": 1107980,
-      "sha256": "c807a33458a85b53cdc7c5c348f55c0a79e64031f511b743a7765b291df8a380"
+      "sha256": "c807a33458a85b53cdc7c5c348f55c0a79e64031f511b743a7765b291df8a380",
+      "git": "8480c00f40464c4786675b42066f9e01897541b3"
     },
     {
       "name": "MaxHealthFix-fabric-MC26.3-26.3.0.1.jar",
       "size": 19014,
-      "sha256": "3c71b54c96dc9d2ef265e4ab370da2cfab64afdf778248f147b8b5b513efd743"
+      "sha256": "3c71b54c96dc9d2ef265e4ab370da2cfab64afdf778248f147b8b5b513efd743",
+      "git": "3bdb01a5223327c2e3c5f39448daae2921ab5adf"
     },
     {
       "name": "MouseTweaks-fabric-mc26.3-2.31.jar",
       "size": 74569,
-      "sha256": "7fa35df568c870c45fd144dc9a54139459ded823615dda32bc09d9025831e655"
+      "sha256": "7fa35df568c870c45fd144dc9a54139459ded823615dda32bc09d9025831e655",
+      "git": "36ad069882e76892f810afc3085c03e0298b17b6"
     },
     {
       "name": "mutantmonsters-v26.3.1-mc26.3.x+fabric.jar",
       "size": 1369167,
-      "sha256": "ae7d2e93376c24bc5f57a1ad7e0ea882179e9e203129134b46a451c8bdc18185"
+      "sha256": "ae7d2e93376c24bc5f57a1ad7e0ea882179e9e203129134b46a451c8bdc18185",
+      "git": "dfdd45ebcb6c30d05caaf2e27d293a3711ba0082"
     },
     {
       "name": "mythicupgrades-fabric-26.3-5.1.1.jar",
       "size": 2375834,
-      "sha256": "a132c0cd181a7f1fe946d2d116f4ba8ea591522a11a1cca8581aa33f62f3add1"
+      "sha256": "a132c0cd181a7f1fe946d2d116f4ba8ea591522a11a1cca8581aa33f62f3add1",
+      "git": "97ed19f85ad45fd9ea3cd58f67eed0c3eaa3fa7b"
     },
     {
       "name": "nerb-fabric-0.6.2+26.3.jar",
       "size": 41033,
-      "sha256": "6f03b94b3e9f55e4315ff849b15f8963011077c0b0b2a91624e5257939d2c912"
+      "sha256": "6f03b94b3e9f55e4315ff849b15f8963011077c0b0b2a91624e5257939d2c912",
+      "git": "a81cdfe7a8043a3955750551640b72e589a67c29"
     },
     {
       "name": "nerb-fabric-0.6.2-1.21.1.jar",
       "size": 49522,
-      "sha256": "0a6d12305c17fefe1072f35d49ea0556e5a78cb6ff34ad41469d564378ea4a27"
+      "sha256": "0a6d12305c17fefe1072f35d49ea0556e5a78cb6ff34ad41469d564378ea4a27",
+      "git": "21039b4f510af63166b16bd06c0f6b9b53c76edf"
     },
     {
       "name": "notenoughanimations-fabric-1.12.7-mc26.3.jar",
       "size": 1866974,
-      "sha256": "f0c4fedede73c9455a0c437c3aebb542396d470d0beb1386b57eda7f34b7a67e"
+      "sha256": "f0c4fedede73c9455a0c437c3aebb542396d470d0beb1386b57eda7f34b7a67e",
+      "git": "5407bb7fd06a8aa43b94d1305db99bb3ca7cd6b2"
     },
     {
       "name": "overgeared-fabric-26.3-1.7.0.jar",
       "size": 1542150,
-      "sha256": "cad08225f2232862c173c71842392ddbe5027a3da041afd68417f23f63d09d1d"
+      "sha256": "cad08225f2232862c173c71842392ddbe5027a3da041afd68417f23f63d09d1d",
+      "git": "8b2b6751c04f997488990be945a51ca83816fb07"
     },
     {
       "name": "particlerain-4.0.3-26.3-fabric.jar",
       "size": 628245,
-      "sha256": "b49e1a77b5b9a2082fe95a250f63692c68cf5118bbb9ffa9173ab65865a67fb7"
+      "sha256": "b49e1a77b5b9a2082fe95a250f63692c68cf5118bbb9ffa9173ab65865a67fb7",
+      "git": "670d0a711c79fc694a5dedd5084d739bebdcf1b7"
     },
     {
       "name": "PrickleMC-fabric-MC26.3-26.3.0.2.jar",
       "size": 85386,
-      "sha256": "87e1559cdb66684784e25eb08e096f6918e81f6b3c473588a491295ea8bf9682"
+      "sha256": "87e1559cdb66684784e25eb08e096f6918e81f6b3c473588a491295ea8bf9682",
+      "git": "221e998955c1b36b2a206ad36aed55189aa28cdc"
     },
     {
       "name": "puzzleslib-v26.3.18-mc26.3.x+fabric.jar",
       "size": 1095082,
-      "sha256": "1b893c7276843a755c560d47707d09e0e9b8eee4a741c1044b524d44229fc2b2"
+      "sha256": "1b893c7276843a755c560d47707d09e0e9b8eee4a741c1044b524d44229fc2b2",
+      "git": "4064ee34b3af43b584530e443be65c3a405d475e"
     },
     {
       "name": "ResourcefulConfig-6.0.2.jar",
       "size": 444092,
-      "sha256": "88ee9fe629e0dfe77306907634e6e8ada164a1a20ff1e2f03968421ea68777d1"
+      "sha256": "88ee9fe629e0dfe77306907634e6e8ada164a1a20ff1e2f03968421ea68777d1",
+      "git": "1047ff2f00acfd656a2163cc1a66b054037260ea"
     },
     {
       "name": "ResourcefulLib-6.0.1.jar",
       "size": 458351,
-      "sha256": "c4b4169d01966780e3e058d42ca31b9c9ba172e26f5c0c2ac59751639324ac48"
+      "sha256": "c4b4169d01966780e3e058d42ca31b9c9ba172e26f5c0c2ac59751639324ac48",
+      "git": "f87519e0d75be13f7371989e83d36cd252ea0cf7"
     },
     {
       "name": "rusticdelight-fabric-26.3-1.7.0.jar",
       "size": 1064440,
-      "sha256": "b01591bce147fd6af0f517055a88e08f104d8abb6b192a543f4c596096325e3f"
+      "sha256": "b01591bce147fd6af0f517055a88e08f104d8abb6b192a543f4c596096325e3f",
+      "git": "f68cb4bf3b1a77e19bdd1290db68360eae4b26db"
     },
     {
       "name": "serversleep-3.jar",
       "size": 9195,
-      "sha256": "962c3c0c77155d8c1cd180a452e823deb42102214945e5aafc49f3af633bbfba"
+      "sha256": "962c3c0c77155d8c1cd180a452e823deb42102214945e5aafc49f3af633bbfba",
+      "git": "971f3d876abf7cbe67df7acfcc9c9c1f521b76e6"
     },
     {
       "name": "shatterlib-fabric-0.7.0-beta.5+26.3.jar",
       "size": 419976,
-      "sha256": "6ae75134565c40e48d72eb1b913b58b2514a4cdcf3526133fc216393802d9595"
+      "sha256": "6ae75134565c40e48d72eb1b913b58b2514a4cdcf3526133fc216393802d9595",
+      "git": "0c32ce8a926f80eae063984041bc78f94dd02f13"
     },
     {
       "name": "shulkerboxtooltip-fabric-5.4.3+26.3.jar",
       "size": 424841,
-      "sha256": "2d4a8abd7f7b66daa5073bf5ea2871b3f2d94864d2497d945f71cc961980aaa6"
+      "sha256": "2d4a8abd7f7b66daa5073bf5ea2871b3f2d94864d2497d945f71cc961980aaa6",
+      "git": "d842114f1da8dfaa9fcd81cf26412067a7f6c819"
     },
     {
       "name": "skinlayers3d-fabric-1.11.4-mc26.3.jar",
       "size": 1892299,
-      "sha256": "82450ed109221b571f60f6115c31a384f9cfb072deb5135b11c16febce672387"
+      "sha256": "82450ed109221b571f60f6115c31a384f9cfb072deb5135b11c16febce672387",
+      "git": "f3067298cf1ef6379692aafb9752f39eaa98dea6"
     },
     {
       "name": "sodium-fabric-0.9.2+mc26.3.jar",
       "size": 1908068,
-      "sha256": "87a5bb39f7e6e41106e77f122f82fc93f9d3bc0b6ebcb746b314172a446a287a"
+      "sha256": "87a5bb39f7e6e41106e77f122f82fc93f9d3bc0b6ebcb746b314172a446a287a",
+      "git": "22b1fde967b10d4a81743571d3dd144bc2410aba"
     },
     {
       "name": "storagedelight-26.10.05-26.3-fabric.jar",
       "size": 1048365,
-      "sha256": "b8bc866b64c1fae01ba4164a60307b0afaec893ec7ed80dbcbbff63084f165d4"
+      "sha256": "b8bc866b64c1fae01ba4164a60307b0afaec893ec7ed80dbcbbff63084f165d4",
+      "git": "23feca948df93ab23110c6e2262f3e68cb6d36c6"
     },
     {
       "name": "SubtleEffects-fabric-26.3-1.15.1-hotfix.1.jar",
       "size": 3513791,
-      "sha256": "8e6755f56af481edd3bc768fe2ec89cff624635bf755de6ec6b3572bdaf23aae"
+      "sha256": "8e6755f56af481edd3bc768fe2ec89cff624635bf755de6ec6b3572bdaf23aae",
+      "git": "a86a00cad1f5c445d427572900ff724cd7aac7f8"
     },
     {
       "name": "trashslot-fabric-26.3-26.3.0.2.jar",
       "size": 149404,
-      "sha256": "4e65a5368338541b496dfe916a207c990f7d8967cc1ccd9ad7637113a6a3e3a9"
+      "sha256": "4e65a5368338541b496dfe916a207c990f7d8967cc1ccd9ad7637113a6a3e3a9",
+      "git": "46441a23b157ddf76142b3ea28a25fc5c89cf4a7"
     },
     {
       "name": "variantsandventures-fabric-1.0.29-mc26.3.jar",
       "size": 1113448,
-      "sha256": "4deca673654a60ba8ff4006781327c707de8d138aa95262e84abe44f33ade6e2"
+      "sha256": "4deca673654a60ba8ff4006781327c707de8d138aa95262e84abe44f33ade6e2",
+      "git": "f6749b73c1d800331d71899d7e72c47ef28b54ae"
     },
     {
       "name": "villagesandpillages-fabric-2.0.0+mc26.3.jar",
       "size": 154180,
-      "sha256": "f92e74fc043e160b93e179c662c7ff9c60f25ed769b513b387cb1a698c6a64f4"
+      "sha256": "f92e74fc043e160b93e179c662c7ff9c60f25ed769b513b387cb1a698c6a64f4",
+      "git": "342ebacb35dfb314c07f0414dcf5ada4d1dbef9a"
     },
     {
       "name": "voicechat-fabric-2.6.27+26.3.jar",
       "size": 5611159,
-      "sha256": "9e1c93144a3f7498e546102f6786aea6e4992866c4c5d21bd2e0edb702399153"
+      "sha256": "9e1c93144a3f7498e546102f6786aea6e4992866c4c5d21bd2e0edb702399153",
+      "git": "eb18ab04bb10923b3bc93acf5acbe5790676795f"
     },
     {
       "name": "wardstone-1.0.0.jar",
-      "size": 58404,
-      "sha256": "367b8be23ad32545b775edcb5cd01eb60d19f946a3f143e97df471e436903092"
+      "size": 83894,
+      "sha256": "d9839fa953b84f3244d420bc63ecf6814001b5e5de97ab5505e31ee1b9f7231e",
+      "git": "0b6a107fe69707089a0e20c4da5bc95067f5a04d"
     },
     {
       "name": "yet_another_config_lib_v3-3.9.7+26.3-fabric.jar",
       "size": 1125377,
-      "sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5"
+      "sha256": "c52d41d444522d9abba994cd4c4ee2e71a065d7c31010f92a9959b80ccb4b0f5",
+      "git": "9d72284fa9713391b089e356738810c6199346e1"
     }
   ]
 }
